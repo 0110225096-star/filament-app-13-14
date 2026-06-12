@@ -1,3 +1,33 @@
-*
-!data/
-!.gitignore
+# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+/storage/app/public
+/storage/debugbar
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/public/hot
+/public/storage
+/.env
+/.env.backup
+.phpunit.result.cache
+.phpstorm.meta.php
+.DS_Store
+Homestead.json
+Homestead.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE directories
+/.idea/
+/.vscode/
+
+# Build outputs
+/public/mix-manifest.json
+/resources/js/dist
+/resources/css/dist
